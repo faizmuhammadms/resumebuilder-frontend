@@ -1,5 +1,5 @@
 import "./App.css";
-import Home from "./pages/home1";
+import Home from "./pages/Home";
 import ResumeGenerator from "./pages/ResumeGenerator";
 import AllDownloads from "./pages/AllDownloads";
 import AllResumes from "./pages/AllResumes";
